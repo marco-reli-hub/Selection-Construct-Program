@@ -141,7 +141,7 @@ int main()
             break;
 
         case 5:
-            cout << "5 - Smallest Number.                                         ]" << endl;
+            cout << "5 - Smallest Number." << endl;
 
             cout << "Enter the first number: ";
             cin >> smallest_num_1;
